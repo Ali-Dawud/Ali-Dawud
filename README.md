@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+<!--
 Ali Dawud — Junior Full Stack Developer (.NET & Vue / React)
 I build clean web interfaces and desktop software with a focus on practical structure, readable code, and steady daily progress.
 • Portfolio Website: https://ali-dawud.github.io
@@ -40,3 +40,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+-->
